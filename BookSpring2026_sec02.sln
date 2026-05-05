@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35219.272
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookSpring2026_sec02", "BookSpring2026_sec02.csproj", "{2257DD1A-A243-4C0F-8C52-BA8A6145CCD3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2257DD1A-A243-4C0F-8C52-BA8A6145CCD3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2257DD1A-A243-4C0F-8C52-BA8A6145CCD3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2257DD1A-A243-4C0F-8C52-BA8A6145CCD3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2257DD1A-A243-4C0F-8C52-BA8A6145CCD3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8AEBA6DB-8050-49D2-A21A-4996184FB157}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,27 @@
+﻿@model List<BookSpring2026_sec02.Models.Book>
+
+<h2>Books</h2>
+
+<form method="get">
+    <input type="text" name="searchString" placeholder="Search books" />
+    <button type="submit">Search</button>
+</form>
+
+<br />
+
+<table class="table">
+    <tr>
+        <th>Title</th>
+        <th>Author</th>
+        <th>Price</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Title</td>
+            <td>@item.Author</td>
+            <td>$@item.Price</td>
+        </tr>
+    }
+</table>

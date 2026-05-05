@@ -1,0 +1,18 @@
+﻿@model List<BooksSpr2026_sec02.Models.CartItem>
+
+<h2>Shopping Cart</h2>
+
+<table>
+    <tr>
+        <th>Title</th>
+        <th>Price</th>
+    </tr>
+    <a asp-controller="Cart" asp-action="Add" asp-route-id="@item.Id">Add to Cart</a>
+@foreach (var item in Model)
+{
+    <tr>
+        <td>@item.Title</td>
+        <td>@item.Price</td>
+    </tr>
+}
+</table>
